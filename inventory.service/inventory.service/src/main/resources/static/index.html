@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Restaurant Inventory System</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="container">
+    <h2>Ingredient Inventory Management</h2>
+
+    <div class="form-section">
+        <h3>Add New Ingredient</h3>
+        <input type="text" id="name" placeholder="Name">
+        <input type="number" id="qty" placeholder="Quantity">
+        <div class="input-group">
+            <label for="unit">Unit of Measure</label>
+            <select id="unit">
+                <option value="" disabled selected>Select Unit</option>
+                <option value="kg">kg (Kilograms)</option>
+                <option value="lbs">lbs (Pounds)</option>
+                <option value="L">L (Liters)</option>
+            </select>
+        </div>
+        <input type="number" id="reorder" placeholder="Reorder Level">
+        <div class="button-group">
+            <button id="submit-btn" onclick="handleSubmit()">Add Item</button>
+            <button id="clear-btn" onclick="resetForm()">Clear</button>
+        </div>
+    </div>
+
+    <table>
+        <thead>
+        <tr>
+            <th>Name</th>
+            <th>Qty</th>
+            <th>Unit</th>
+            <th>Status</th>
+            <th>Update</th>
+            <th>Delete</th>
+        </tr>
+        </thead>
+        <tbody id="inventory-body"></tbody>
+    </table>
+</div>
+
+<script src="assets/index.js"></script>
+</body>
+</html>
